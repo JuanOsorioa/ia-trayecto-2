@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./styel.css">
+    <title>Asistente del clan</title>
+  </head>
+
+  <body>
+    <main class="asistente">
+
+      <header>
+        <h1>Asistente del clan</h1>
+        <p class="aviso">
+          Mensajes generados por una Inteligencia Artificial, verifique información importante.
+        </p>
+      </header>
+
+      <section class="chat">
+
+        <!-- Pregunta del usuario -->
+        <div class="mensaje usuario">
+          <p>Hola ¿Dónde puedo comprar hamburguesas?</p>
+        </div>
+
+        <!-- Estado de respuesta -->
+        <div class="mensaje cargando">
+          <p>Buscando una respuesta...</p>
+        </div>
+
+        <!-- Respuesta del asistente -->
+        <div class="mensaje asistente">
+          <p>¡Hola! Claro que sí. Puedes comprar tu hamburguesa en Tierra Querida.</p>
+          <p class="fuente">
+            Fuente:
+            <a href="#">Página oficial del restaurante</a>
+          </p>
+        </div>
+
+        <!-- Estado de error -->
+        <div class="mensaje asistente error">
+          <p>
+            No dispongo de la respuesta a esa pregunta, pero puedo proporcionarte
+            el contacto del restaurante si quieres.
+          </p>
+        </div>
+
+        <!-- Estado vacío -->
+        <div class="mensaje vacio">
+          <p>Aún no hay mensajes. ¡Escribe tu pregunta para comenzar!</p>
+        </div>
+
+      </section>
+
+      <!-- Formulario para enviar preguntas -->
+      <form>
+        <input type="text" placeholder="Escribe aquí">
+        <button type="submit">Enviar</button>
+      </form>
+
+      <!-- Contacto humano -->
+      <a class="humano" href="#">Hablar con un coach</a>
+
+    </main>
+  </body>
+</html>
